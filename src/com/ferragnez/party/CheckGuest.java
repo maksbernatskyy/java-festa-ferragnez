@@ -26,7 +26,7 @@ public static void main(String[] args) {
     for(int i = 0; i < 12; i++) {
         String thisName = list[i];
 
-        if(name.toLowerCase().equals(thisName.toLowerCase())) {
+        if(name.toLowerCase().trim().equals(thisName.toLowerCase().trim())) {
             isMember = true;
             break;
         }
