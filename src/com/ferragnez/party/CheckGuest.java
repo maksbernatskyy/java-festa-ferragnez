@@ -5,8 +5,6 @@ import java.util.Arrays;
 // Permette di scrivere input dal terminale
 import java.util.Scanner;
 
-import javax.swing.text.MaskFormatter;
-
 public class CheckGuest {
 public static void main(String[] args) {
     // List of invitates
@@ -23,13 +21,24 @@ public static void main(String[] args) {
     boolean isMember = false; 
     input.close();
 
-    for(int i = 0; i < 12; i++) {
+    /* Method for
+    for(int i = 0; i < list.length; i++) {
         String thisName = list[i];
 
         if(name.toLowerCase().trim().equals(thisName.toLowerCase().trim())) {
             isMember = true;
             break;
         }
+    }
+    */
+
+    // Method while
+    int i = 0;
+    while(i < list.length && !isMember) {
+        if(name.toLowerCase().trim().equals(list[i].toLowerCase().trim())) {
+            isMember = true;
+        }
+        i++;
     }
 
     if(isMember) {
